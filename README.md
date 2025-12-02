@@ -44,13 +44,6 @@ Tenho certificações em **Arquitetura de Software** (3 camadas, DDD, Microservi
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-![Douglas GitHub Stats](https://github-readme-stats.vercel.app/api?username=Douglasr129&show_icons=true&theme=dracula)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Douglasr129&layout=compact&theme=dracula)
-
----
-
 ✨ Sempre em busca de novos desafios e oportunidades para aplicar minhas habilidades em projetos inovadores!
 
 <!--
